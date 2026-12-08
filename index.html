@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UPGRADE — Gaming Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">UPGRADE<span>.</span></a>
+
+  <nav>
+    <a href="#home">Bosh sahifa</a>
+    <a href="#products">Mahsulotlar</a>
+    <a href="#about">Biz haqimizda</a>
+  </nav>
+
+  <div class="header-actions">
+    <button id="cartButton" class="header-btn">
+      Savatcha <span id="cartCount">0</span>
+    </button>
+    <button id="adminButton" class="header-btn">ADMIN</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">NEXT LEVEL GAMING</p>
+      <h1>YOUR GAME.<br><span>YOUR RULES.</span></h1>
+      <p>Gaming uchun kerakli barcha jihozlar bir joyda.</p>
+      <a href="#products" class="main-btn">XARID QILISH ↗</a>
+    </div>
+    <div class="hero-decoration">UPGRADE</div>
+  </section>
+
+  <section class="products-section" id="products">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">OUR COLLECTION</p>
+        <h2>MAHSULOTLAR<span>.</span></h2>
+      </div>
+      <p class="muted">Gaming uchun eng kerakli jihozlar</p>
+    </div>
+
+    <div id="productGrid" class="product-grid">
+      <p class="loading">Mahsulotlar yuklanmoqda...</p>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <p class="eyebrow">ABOUT UPGRADE</p>
+    <h2>LEVEL UP YOUR SETUP.</h2>
+    <p>UPGRADE — gaming jihozlari uchun zamonaviy onlayn do‘kon.</p>
+  </section>
+</main>
+
+<!-- SAVATCHA -->
+<div id="cartModal" class="modal">
+  <div class="modal-content">
+    <button class="close" data-close="cartModal">✕</button>
+    <h2>SAVATCHA</h2>
+    <div id="cartItems"></div>
+    <h3>Jami: <span id="cartTotal">0</span> so‘m</h3>
+
+    <form id="orderForm">
+      <input id="customerName" placeholder="Ismingiz" required>
+      <input id="customerPhone" placeholder="Telefon raqamingiz" required>
+      <input id="customerAddress" placeholder="Manzilingiz" required>
+      <button class="main-btn full-btn">BUYURTMA BERISH</button>
+    </form>
+  </div>
+</div>
+
+<!-- ADMIN LOGIN -->
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <button class="close" data-close="loginModal">✕</button>
+    <p class="eyebrow">SECURE ACCESS</p>
+    <h2>ADMIN LOGIN</h2>
+
+    <form id="loginForm">
+      <input id="adminEmail" type="email" placeholder="Admin email" required>
+      <input id="adminPassword" type="password" placeholder="Parol" required>
+      <button class="main-btn full-btn">LOGIN →</button>
+    </form>
+    <p id="loginMessage" class="message"></p>
+  </div>
+</div>
+
+<!-- ADMIN PANEL -->
+<section id="adminPanel" class="admin-panel">
+  <div class="admin-heading">
+    <div>
+      <p class="eyebrow">CONTROL CENTER</p>
+      <h2>ADMIN PANEL</h2>
+    </div>
+    <button id="logoutButton" class="header-btn">CHIQISH</button>
+  </div>
+
+  <div class="admin-form">
+    <h3>YANGI MAHSULOT QO‘SHISH</h3>
+    <form id="productForm">
+      <input id="productName" placeholder="Mahsulot nomi" required>
+      <input id="productPrice" type="number" min="1" placeholder="Narxi (so‘m)" required>
+      <input id="productImage" type="url" placeholder="Rasm URL manzili" required>
+      <input id="productCategory" placeholder="Kategoriya (Mouse, Keyboard...)" required>
+      <textarea id="productDescription" placeholder="Mahsulot haqida"></textarea>
+      <button class="main-btn">MAHSULOT QO‘SHISH +</button>
+    </form>
+  </div>
+
+  <h3>MAHSULOTLARNI BOSHQARISH</h3>
+  <div id="adminProducts" class="admin-products"></div>
+</section>
+
+<footer>
+  <a href="#" class="logo">UPGRADE<span>.</span></a>
+  <p>© 2026 UPGRADE. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

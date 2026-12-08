@@ -217,8 +217,8 @@ document.getElementById("adminButton").onclick = () => {
 document.getElementById("loginForm").addEventListener("submit", async event => {
   event.preventDefault();
 
-  const email = document.getElementById("adminEmail").value.trim();
-  const password = document.getElementById("adminPassword").value;
+  const email = document.getElementById("Admin-yahyo").value.trim();
+  const password = document.getElementById("A9638686a").value;
 
   const message = document.getElementById("loginMessage");
   message.textContent = "Tekshirilmoqda...";
